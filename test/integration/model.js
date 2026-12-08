@@ -5,7 +5,6 @@ var assert = require('assert');
 var equal = assert.strictEqual;
 var deepEqual = assert.deepEqual;
 var helpers = require('./helpers');
-var QueryBuilder = require('knex/lib/query/builder');
 
 module.exports = function(bookshelf) {
   describe('Model', function() {
@@ -374,7 +373,7 @@ module.exports = function(bookshelf) {
       });
 
       it('returns the Knex builder when no arguments are passed', function() {
-        equal(model.query() instanceof QueryBuilder, true);
+        equal(model.query() instanceof bookshelf.knex.queryBuilder().constructor, true);
       });
 
       it('calls Knex builder method with the first argument, returning the model', function() {

@@ -1,6 +1,6 @@
 {
   "name": "bookshelf",
-  "version": "1.2.0-alakajam.1",
+  "version": "1.2.0-alakajam.2",
   "description": "A lightweight ORM for PostgreSQL, MySQL, and SQLite3",
   "main": "bookshelf.js",
   "scripts": {
@@ -62,7 +62,7 @@
     "uuid": "^3.3.3"
   },
   "peerDependencies": {
-    "knex": ">=0.15.0 <0.22.0"
+    "knex": ">=0.15.0 <4.0.0"
   },
   "author": {
     "name": "Tim Griesser",
